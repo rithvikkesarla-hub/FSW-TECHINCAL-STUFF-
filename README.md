@@ -1,14 +1,6 @@
 # Minimal AI Chatbot
 
-A minimal AI chatbot built with **FastAPI**, **LangChain**, and the **Groq API**, featuring a vanilla HTML/CSS/JavaScript frontend. Developed as part of a technical recruitment assignment.
-
-## Features
-- **Accept & display messages**: Clean chat interface for sending and receiving messages.
-- **Groq & LangChain Integration**: Uses the `groq/compound-mini` model via the Groq API, abstracted through LangChain.
-- **Streaming Responses** ⭐: Real-time typing effect using Server-Sent Events (SSE).
-- **Conversation Memory** ⭐: Maintains full conversation context for the duration of the active session.
-- **Clear Chat** ⭐: Reset the conversation at any time with a single click.
-- **Custom System Prompt** ⭐: The assistant is initialized with a configurable system prompt.
+A minimal AI chatbot built with **FastAPI**, **LangChain**, and the **Groq API**, featuring a vanilla HTML/CSS/JavaScript frontend.
 
 ## Tech Stack
 - **Backend**: Python, FastAPI, LangChain, LangChain-Groq
